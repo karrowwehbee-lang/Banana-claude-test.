@@ -23,11 +23,11 @@
  "caption": "Around the table.\n\nA boardroom designed for long sessions: one long table with built-in microphones and a planted centre line, a slatted ceiling with linear lights, walnut walls and a wall of green marble that anchors the room. Storage is built in under the windows and into lit shelving.\n\nInterior design & 3D visualization by KAÏRA Interior Design.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #boardroom #meetingroom #conferenceroom #officedesign #workspacedesign #corporateinterior #walnut #marble #lightingdesign #3dvisualization",
  "full_caption": "Around the table.\n\nA boardroom designed for long sessions: one long table with built-in microphones and a planted centre line, a slatted ceiling with linear lights, walnut walls and a wall of green marble that anchors the room. Storage is built in under the windows and into lit shelving.\n\nInterior design & 3D visualization by KAÏRA Interior Design.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #boardroom #meetingroom #conferenceroom #officedesign #workspacedesign #corporateinterior #walnut #marble #lightingdesign #3dvisualization",
- "status": "ready",
+ "status": "published",
  "created": "2026-11-16",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-11-29T17:38:40Z",
+ "media_id": "18422986351085454",
+ "permalink": "https://www.instagram.com/p/DgVYn6fkfCh/",
  "checks": [
   "019-1: b03 whole, 100 %, pixel-identical on the HD slide",
   "019-2: b01 whole, 100 %, pixel-identical on the HD slide",
@@ -35,5 +35,15 @@
   "019-4: b02 whole, 100 %, pixel-identical on the HD slide",
   "019-5: b04 whole, 100 %, pixel-identical on the HD slide",
   "019-6: b05 whole, 100 %, pixel-identical on the HD slide"
- ]
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/019_around-the-table/1.jpg",
+  "2.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/019_around-the-table/2.jpg",
+  "3.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/019_around-the-table/3.jpg",
+  "4.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/019_around-the-table/4.jpg",
+  "5.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/019_around-the-table/5.jpg",
+  "6.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/019_around-the-table/6.jpg",
+  "7.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/019_around-the-table/7.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)"
 }
