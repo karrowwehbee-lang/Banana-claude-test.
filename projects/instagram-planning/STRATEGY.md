@@ -86,3 +86,12 @@ Next 7 days ready in the queue (012–018, one Reel on Wed 25 Nov).
 
 **24 Nov 2026 — Karen:** captions stay in English (no switch to French, no change to the caption rules). KAÏRA and SKR are
 separate companies: never mention, tag, collaborate with or show SKR on the KAÏRA account or in KAÏRA client material.
+
+**29 Nov 2026 (weekly review — posts 012–018, 22–28 Nov).** Reach per post 19–47: Reel 015 *Before the furniture* best
+(47 accounts, 78 views); carousels 19–35 (weakest: 018 *Forest green & brass*, 19 after < 1 day; 014 *The media wall*, 21).
+0–1 like per post, no saves, no shares, 1 comment (013). +27 new followers over the week, but the profile shows 2,531
+followers today (3,042 on 22 Nov): the follower base keeps shrinking, most likely inactive accounts leaving, so the
+real audience is small and new reach must come from non-followers. Daily account reach peaked on 24 Nov (64, the day the
+20 Highlight stories went out) and 25 Nov (79, Reel day). **Decision:** keep two Reels a week (Reels again ≈ 1.8× carousels);
+the next Reels are 022 (2 Dec) and 024 (4 Dec). Captions stay in English (Karen, 24 Nov). No hashtag change (no per-hashtag
+data). Next 7 days (019–025) already rendered and previewed; queue holds 16 ready items, to 14 Dec.
