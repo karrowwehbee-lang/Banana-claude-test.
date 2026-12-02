@@ -20,12 +20,18 @@
  "caption": "Behind the doors.\n\nOne dressing room, shown closed and then open: tall cream doors with smoked glass at the centre, a lit glass tower for display, and behind them walnut shelving, hanging rails and drawers planned piece by piece.\n\nSave it for your own dressing room.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #dressingroom #walkincloset #wardrobedesign #closetdesign #bespokefurniture #customfurniture #joinerydesign #walnut #storagedesign #bedroomdesign",
  "full_caption": "Behind the doors.\n\nOne dressing room, shown closed and then open: tall cream doors with smoked glass at the centre, a lit glass tower for display, and behind them walnut shelving, hanging rails and drawers planned piece by piece.\n\nSave it for your own dressing room.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #dressingroom #walkincloset #wardrobedesign #closetdesign #bespokefurniture #customfurniture #joinerydesign #walnut #storagedesign #bedroomdesign",
- "status": "ready",
+ "status": "published",
  "created": "2026-11-16",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-02T17:40:00Z",
+ "media_id": "18142546804724355",
+ "permalink": "https://www.instagram.com/reel/DgdHINlhpMA/",
  "checks": [
   "reel 26.7 s — renders shown whole: d13, d16, d09, d12, d10, d11, d15, d14"
- ]
+ ],
+ "media_urls": {
+  "reel.mp4": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/022_behind-the-doors-reel/reel.mp4",
+  "cover.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/022_behind-the-doors-reel/cover.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)",
+ "note": "Windsor create_video_post timed out after 60 s; the Reel was found published by get_data (date filter), so it was not re-sent."
 }
