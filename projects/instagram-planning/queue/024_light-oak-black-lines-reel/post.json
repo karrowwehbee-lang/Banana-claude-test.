@@ -17,12 +17,18 @@
  "caption": "Light oak, black lines.\n\nA compact office in light oak and black: a desk with a slatted front and a sculpted return, open shelving in both tones, a lounge corner with wooden armchairs and a glazed wall that hides a coffee station.\n\nSave it for your next office project.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #officedesign #workspacedesign #officeinterior #oakwood #officefurniture #deskdesign #bespokefurniture #minimaloffice #3dvisualization #interiorrender",
  "full_caption": "Light oak, black lines.\n\nA compact office in light oak and black: a desk with a slatted front and a sculpted return, open shelving in both tones, a lounge corner with wooden armchairs and a glazed wall that hides a coffee station.\n\nSave it for your next office project.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #officedesign #workspacedesign #officeinterior #oakwood #officefurniture #deskdesign #bespokefurniture #minimaloffice #3dvisualization #interiorrender",
- "status": "ready",
+ "status": "published",
  "created": "2026-11-16",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-05T17:39:32Z",
+ "media_id": "18351858787281261",
+ "permalink": "https://www.instagram.com/reel/Dgk1d6-BWsn/",
  "checks": [
   "reel 18.3 s — renders shown whole: l06, l04, l03, l02, l05"
- ]
+ ],
+ "media_urls": {
+  "reel.mp4": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/024_light-oak-black-lines-reel/reel.mp4",
+  "cover.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/024_light-oak-black-lines-reel/cover.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)",
+ "note": "create_video_post timed out after 60 s; publication confirmed with get_data (not re-sent). Planned for 4 Dec, published 5 Dec: the 4 Dec run did not fire."
 }
