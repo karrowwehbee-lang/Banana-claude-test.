@@ -95,3 +95,13 @@ real audience is small and new reach must come from non-followers. Daily account
 20 Highlight stories went out) and 25 Nov (79, Reel day). **Decision:** keep two Reels a week (Reels again ≈ 1.8× carousels);
 the next Reels are 022 (2 Dec) and 024 (4 Dec). Captions stay in English (Karen, 24 Nov). No hashtag change (no per-hashtag
 data). Next 7 days (019–025) already rendered and previewed; queue holds 16 ready items, to 14 Dec.
+
+**6 Dec 2026 (weekly review — posts 019–024, 29 Nov–5 Dec; no post on 4 Dec, the daily run did not start that day).**
+Reach per post: Reel 024 *Light oak, black lines* best (66 accounts after < 1 day, 85 views), Reel 022 *Behind the doors*
+50; single image 020 *A bar for six* 36; carousels 21–24 (weakest: 021 *The private office*, 21; 2 profile visits).
+0–1 like per post, no saves, no shares, no comments. +13 new followers over the week, but the profile shows 2,185 followers
+today (2,531 on 29 Nov): the base keeps shrinking. Daily account reach: 70 on 5 Dec (Reel day), 11 on 4 Dec (no post).
+**Decision:** Reels reach ≈ 2.6× carousels (58 vs 23 on average): keep two Reels a week, and new specs from 035 on carry
+two Reels a week (Wed and Fri), without reordering the items Karen has already previewed (the week of 6–12 Dec has one
+Reel, 029). Lesson: a day without a post drops reach to almost nothing — the daily run must not be skipped. No hashtag
+change (no per-hashtag data). Next 7 days (025–031) rendered and previewed; queue holds 10 ready items, to 15 Dec.
