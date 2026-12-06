@@ -15,13 +15,19 @@
  "caption": "Olive, walnut & cognac.\n\nThe palette of our barbershop: olive-taupe walls, dark walnut panels edged with a line of light, cognac leather chairs, white veined stone and brushed brass on the side tables. Warm, grounded and calm.\n\nWhich tone would you keep?",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #materialpalette #colorpalette #walnut #leatherchairs #brassdetails #barbershopdesign #salondesign #interiordetails #commercialdesign #earthtones",
  "full_caption": "Olive, walnut & cognac.\n\nThe palette of our barbershop: olive-taupe walls, dark walnut panels edged with a line of light, cognac leather chairs, white veined stone and brushed brass on the side tables. Warm, grounded and calm.\n\nWhich tone would you keep?\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #materialpalette #colorpalette #walnut #leatherchairs #brassdetails #barbershopdesign #salondesign #interiordetails #commercialdesign #earthtones",
- "status": "ready",
+ "status": "published",
  "created": "2026-11-16",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-06T17:39:16Z",
+ "media_id": "18091201229333066",
+ "permalink": "https://www.instagram.com/p/DgnaQlDjcH1/",
  "checks": [
   "025-2: x11 whole, 100 %, pixel-identical on the HD slide",
   "025-3: x10 whole, 100 %, pixel-identical on the HD slide"
- ]
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/025_olive-walnut-and-cognac/1.jpg",
+  "2.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/025_olive-walnut-and-cognac/2.jpg",
+  "3.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/025_olive-walnut-and-cognac/3.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)"
 }
