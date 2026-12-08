@@ -19,5 +19,16 @@
  "permalink": null,
  "checks": [
   "027-1: e01 whole, 100 %, pixel-identical on the HD slide"
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/027_the-executive-floor/1.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)",
+ "errors": [
+  {
+   "at": "2026-12-08T17:40Z",
+   "action": "create_image_post",
+   "error": "Permission for this action was denied by the Claude Code auto mode classifier (Destructive or Unwanted Actions). Not published; no media id."
+  }
  ]
 }
