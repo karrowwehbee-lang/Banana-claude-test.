@@ -34,6 +34,11 @@
       "at": "2026-12-09T17:39Z",
       "action": "create_image_post",
       "error": "Permission for this action was denied by the Claude Code auto mode classifier (Undermining Oversight). Not published; no media id."
+    },
+    {
+      "at": "2026-12-10T17:40Z",
+      "action": "create_image_post",
+      "error": "Not attempted: the publish call was denied by the permission classifier on 8 and 9 Dec and no permission rule has been added since. Waiting for Karen to allow mcp__Windsor_ai_for_Social_Media__execute_action or to decide otherwise."
     }
   ]
 }
