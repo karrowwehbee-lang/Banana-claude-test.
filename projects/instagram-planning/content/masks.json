@@ -209,5 +209,51 @@
    "polarity": "dark",
    "method": "horizontal"
   }
+ ],
+ "s10": [
+  {
+   "what": "Salon illuminated name sign, letters and halo (Karen, 11 Dec 2026: mask the 028 sign) — 'a' cut by the left edge",
+   "box": [
+    0,
+    350,
+    125,
+    485
+   ],
+   "method": "coons"
+  },
+  {
+   "what": "Salon illuminated name sign, letters and halo (Karen, 11 Dec 2026: mask the 028 sign) — 'te' cut by the left edge",
+   "box": [
+    0,
+    530,
+    128,
+    668
+   ],
+   "method": "coons"
+  }
+ ],
+ "s11": [
+  {
+   "what": "Salon illuminated name sign, letters and halo (Karen, 11 Dec 2026: mask the 028 sign)",
+   "box": [
+    905,
+    490,
+    1150,
+    705
+   ],
+   "method": "coons"
+  }
+ ],
+ "s14": [
+  {
+   "what": "Salon illuminated name sign, letters and halo (Karen, 11 Dec 2026: mask the 028 sign) — beside the figure, stops above her shoulder",
+   "box": [
+    448,
+    492,
+    600,
+    682
+   ],
+   "method": "coons"
+  }
  ]
 }
