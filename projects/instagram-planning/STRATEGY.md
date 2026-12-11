@@ -38,8 +38,10 @@ retail renders follow the rules above (inner slides; retail every two weeks). Ne
   avant toute publication. » Watermarks (CapCut AI…), file paths, object names and ids, section numbers and stray AI
   lettering are masked before publication through `content/masks.json` (`tools/clean.py`): the masks are applied in
   memory when the slide is rendered, the original file never changes, and `post.json` lists each mask in its checks.
-  Every new image is checked by OCR (`tesseract`) and by eye before its post is written. Design signage that belongs to
-  the project (a salon's illuminated name) and plan dimensions are part of the design and stay.
+  Every new image is checked by OCR (`tesseract`) and by eye before its post is written. Signs with a business name are
+  masked too (Karen chose to mask the beauty salon's illuminated name on 028, 11 Dec), and so are TV screens showing
+  logos or titles. Plan dimensions are part of the drawing and stay. Posts already published are left as they are:
+  Karen decided on 11 Dec to keep 012, 014 and 016 online unchanged (TV screens, "AFFICHE PUBLICITAIRE" labels).
 
 ## No repetition
 - A render is not used as a cover again within 60 days, nor in any slot within 21 days (history.json + queue).
