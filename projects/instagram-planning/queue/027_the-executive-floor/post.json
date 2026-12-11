@@ -12,11 +12,11 @@
   "caption": "The executive floor.\n\nOne open floor, three uses: a lounge in cream leather around a walnut and black table, a meeting table by the windows, and a desk in front of stone-backed shelving, with stone-clad columns framing the city view.\n\nWorkspaces — executive office.",
   "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #executiveoffice #officedesign #workspacedesign #officeinterior #corporateinterior #walnut #naturalstone #cityview #indirectlighting",
   "full_caption": "The executive floor.\n\nOne open floor, three uses: a lounge in cream leather around a walnut and black table, a meeting table by the windows, and a desk in front of stone-backed shelving, with stone-clad columns framing the city view.\n\nWorkspaces — executive office.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #executiveoffice #officedesign #workspacedesign #officeinterior #corporateinterior #walnut #naturalstone #cityview #indirectlighting",
-  "status": "ready",
+  "status": "published",
   "created": "2026-11-16",
-  "published_at": null,
-  "media_id": null,
-  "permalink": null,
+  "published_at": "2026-12-11T13:32:30Z",
+  "media_id": "18029145491939981",
+  "permalink": "https://www.instagram.com/p/Dgz1_h5jEq_/",
   "checks": [
     "027-1: e01 whole, 100 %, pixel-identical on the HD slide"
   ],
@@ -39,6 +39,11 @@
       "at": "2026-12-10T17:40Z",
       "action": "create_image_post",
       "error": "Not attempted: the publish call was denied by the permission classifier on 8 and 9 Dec and no permission rule has been added since. Waiting for Karen to allow mcp__Windsor_ai_for_Social_Media__execute_action or to decide otherwise."
+    },
+    {
+      "at": "2026-12-11T13:32Z",
+      "action": "create_image_post",
+      "error": "Resolved: published at Karen's request of 11 Dec (\"Merci de reprendre les publications\")."
     }
   ]
 }

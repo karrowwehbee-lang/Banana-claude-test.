@@ -1663,6 +1663,45 @@
   "dup_of": null,
   "md5": "e2df0a637e8ad4b3a85616accb70c889"
  },
+ "z01": {
+  "path": "projects/instagram-planning/sources/2026-12-11/01.jpg",
+  "project": "Workspaces",
+  "space": "Office or lounge — TV wall in light oak, fluted cream panel, lit shelf niche, glass partition",
+  "size": [
+   2558,
+   1439
+  ],
+  "tv_on": false,
+  "brands": false,
+  "dup_of": null,
+  "md5": "3033af6944f862a3d016c41d9797f821"
+ },
+ "z02": {
+  "path": "projects/instagram-planning/sources/2026-12-11/02.jpg",
+  "project": "Workspaces",
+  "space": "Executive office — curved stone wall and lit credenza, desk, lounge by the windows (corner view)",
+  "size": [
+   2558,
+   1296
+  ],
+  "tv_on": false,
+  "brands": false,
+  "dup_of": null,
+  "md5": "aadee844700f8134a6815dbccef59a6f"
+ },
+ "z03": {
+  "path": "projects/instagram-planning/sources/2026-12-11/03.jpg",
+  "project": "Workspaces",
+  "space": "Executive office — veined stone wall framed by lit walnut niches, sculptural desk, lounge (front view)",
+  "size": [
+   2559,
+   1296
+  ],
+  "tv_on": false,
+  "brands": false,
+  "dup_of": null,
+  "md5": "1c2a860af4a1a0fc0a473f5a75047a5a"
+ },
  "h01": {
   "path": "projects/instagram-planning/sources/earlier/01.jpg",
   "project": "Villa",

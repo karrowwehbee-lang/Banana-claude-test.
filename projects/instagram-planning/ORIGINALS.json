@@ -1046,5 +1046,29 @@
    1450,
    2576
   ]
+ },
+ "z01": {
+  "path": "projects/instagram-planning/sources/2026-12-11/01.jpg",
+  "md5": "3033af6944f862a3d016c41d9797f821",
+  "pixels": [
+   2558,
+   1439
+  ]
+ },
+ "z02": {
+  "path": "projects/instagram-planning/sources/2026-12-11/02.jpg",
+  "md5": "aadee844700f8134a6815dbccef59a6f",
+  "pixels": [
+   2558,
+   1296
+  ]
+ },
+ "z03": {
+  "path": "projects/instagram-planning/sources/2026-12-11/03.jpg",
+  "md5": "1c2a860af4a1a0fc0a473f5a75047a5a",
+  "pixels": [
+   2559,
+   1296
+  ]
  }
 }

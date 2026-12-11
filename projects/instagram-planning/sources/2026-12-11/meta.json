@@ -1,0 +1,20 @@
+{
+ "01.jpg": {
+  "id": "z01",
+  "project": "Workspaces",
+  "space": "Office or lounge — TV wall in light oak, fluted cream panel, lit shelf niche, glass partition",
+  "tv_on": false
+ },
+ "02.jpg": {
+  "id": "z02",
+  "project": "Workspaces",
+  "space": "Executive office — curved stone wall and lit credenza, desk, lounge by the windows (corner view)",
+  "tv_on": false
+ },
+ "03.jpg": {
+  "id": "z03",
+  "project": "Workspaces",
+  "space": "Executive office — veined stone wall framed by lit walnut niches, sculptural desk, lounge (front view)",
+  "tv_on": false
+ }
+}

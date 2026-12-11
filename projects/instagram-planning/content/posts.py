@@ -603,3 +603,20 @@ P(id="034", slug="at-the-desk", pillar="Process", kind="carousel", renders=["h02
           "Interior design & 3D visualization by KAÏRA Interior Design.",
   hashtags=" ".join(CORE + ["#behindthescenes", "#workinprogress", "#designprocess", "#revit", "#blender3d", "#3dmodeling",
                             "#3dvisualization", "#archviz", "#studiolife"]))
+
+# 035 — Workspaces — materials (Sat): new executive-office visuals sent by Karen on 11 Dec 2026 (z03, z02).
+# Wider than the slide: shown whole, scaled to fit, never cropped. No "3D render" wording (see sources/2026-12-11).
+P(id="035", slug="stone-walnut-and-light", pillar="Materials", kind="carousel", renders=["z03", "z02"],
+  build=lambda S: [
+      S.palette_slide("white", "Material study", "Stone, walnut<br>&amp; light", [
+          ("Veined stone", S.sample("z03", (1120, 320, 1280, 420))), ("Walnut", S.sample("z03", (1000, 955, 1500, 1020))),
+          ("Light oak", S.sample("z03", (500, 400, 580, 760))), ("Cream leather", S.sample("z03", (2300, 940, 2440, 1000)))],
+          "Tints sampled from our visuals."),
+      S.render_slide("z03", "white", "A stone wall framed by lit walnut niches", "02 / 03"),
+      S.render_slide("z02", "white", "The stone wall, curved behind the desk", "03 / 03")],
+  caption="Stone, walnut & light.\n\nAn executive office built on four materials: a veined light stone behind the desk, "
+          "warm walnut for the desk and its pedestal, light oak panelling and cream leather in the lounge. Lines of warm "
+          "light trace every edge, from the ceiling cove to the niches.\n\nStraight or curved: which stone wall would "
+          "you choose?\n\nWorkspaces — executive office.",
+  hashtags=" ".join(CORE + ["#executiveoffice", "#officedesign", "#officeinterior", "#luxuryoffice", "#naturalstone",
+                            "#walnut", "#oakwood", "#indirectlighting", "#materialpalette", "#workspacedesign"]))
