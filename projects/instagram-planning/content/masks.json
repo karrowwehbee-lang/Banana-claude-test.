@@ -1,0 +1,213 @@
+{
+ "z01": [
+  {
+   "what": "CapCut AI watermark — sparkle",
+   "box": [
+    322,
+    55,
+    385,
+    86
+   ],
+   "thr": 3,
+   "grow": 4,
+   "method": "horizontal"
+  },
+  {
+   "what": "CapCut AI watermark — letters on the ceiling",
+   "box": [
+    40,
+    76,
+    410,
+    123
+   ],
+   "thr": 3,
+   "grow": 6,
+   "method": "horizontal"
+  },
+  {
+   "what": "CapCut AI watermark — descender on the panel",
+   "box": [
+    140,
+    123,
+    185,
+    142
+   ],
+   "thr": 25,
+   "grow": 2,
+   "method": "horizontal"
+  },
+  {
+   "what": "illegible lettering on the glass partition",
+   "box": [
+    2320,
+    330,
+    2500,
+    395
+   ]
+  },
+  {
+   "what": "illegible numbers on the glass partition",
+   "box": [
+    2335,
+    755,
+    2400,
+    825
+   ]
+  }
+ ],
+ "h03": [
+  {
+   "what": "title bar: file path with personal and client names",
+   "box": [
+    0,
+    414,
+    690,
+    452
+   ],
+   "thr": 12,
+   "grow": 3,
+   "method": "horizontal"
+  },
+  {
+   "what": "viewport overlay: object names and ids",
+   "box": [
+    28,
+    541,
+    655,
+    600
+   ],
+   "thr": 4,
+   "grow": 3,
+   "method": "horizontal"
+  },
+  {
+   "what": "node editor breadcrumb: object name and id",
+   "box": [
+    598,
+    1613,
+    872,
+    1645
+   ],
+   "thr": 12,
+   "grow": 3,
+   "method": "horizontal"
+  },
+  {
+   "what": "node editor breadcrumb over the nodes: object name and id",
+   "box": [
+    932,
+    1622,
+    1300,
+    1655
+   ],
+   "thr": 30,
+   "grow": 2,
+   "method": "horizontal"
+  },
+  {
+   "what": "outliner: imported object names and codes",
+   "box": [
+    1372,
+    1328,
+    1450,
+    1582
+   ],
+   "thr": 12,
+   "grow": 3,
+   "method": "horizontal"
+  }
+ ],
+ "h02": [
+  {
+   "what": "view tab: section number Coupe 354",
+   "box": [
+    862,
+    188,
+    956,
+    217
+   ],
+   "thr": 25,
+   "grow": 2,
+   "polarity": "dark",
+   "method": "horizontal"
+  },
+  {
+   "what": "view tab: section number Coupe 355",
+   "box": [
+    1039,
+    197,
+    1133,
+    227
+   ],
+   "thr": 25,
+   "grow": 2,
+   "polarity": "dark",
+   "method": "horizontal"
+  },
+  {
+   "what": "view tab: section number Coupe 356",
+   "box": [
+    1216,
+    207,
+    1310,
+    237
+   ],
+   "thr": 25,
+   "grow": 2,
+   "polarity": "dark",
+   "method": "horizontal"
+  },
+  {
+   "what": "view tab: section number Coupe 357",
+   "box": [
+    1393,
+    216,
+    1487,
+    245
+   ],
+   "thr": 25,
+   "grow": 2,
+   "polarity": "dark",
+   "method": "horizontal"
+  },
+  {
+   "what": "view tab: section number Coupe 358",
+   "box": [
+    1570,
+    225,
+    1663,
+    255
+   ],
+   "thr": 25,
+   "grow": 2,
+   "polarity": "dark",
+   "method": "horizontal"
+  },
+  {
+   "what": "view tab: section number Coupe 359",
+   "box": [
+    1745,
+    235,
+    1837,
+    265
+   ],
+   "thr": 25,
+   "grow": 2,
+   "polarity": "dark",
+   "method": "horizontal"
+  },
+  {
+   "what": "view tab: section number Coupe 360",
+   "box": [
+    1918,
+    245,
+    2008,
+    276
+   ],
+   "thr": 25,
+   "grow": 2,
+   "polarity": "dark",
+   "method": "horizontal"
+  }
+ ]
+}

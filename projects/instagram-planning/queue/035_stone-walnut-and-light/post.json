@@ -5,16 +5,18 @@
  "kind": "carousel",
  "renders": [
   "z03",
-  "z02"
+  "z02",
+  "z01"
  ],
  "files": [
   "1.jpg",
   "2.jpg",
-  "3.jpg"
+  "3.jpg",
+  "4.jpg"
  ],
- "caption": "Stone, walnut & light.\n\nAn executive office built on four materials: a veined light stone behind the desk, warm walnut for the desk and its pedestal, light oak panelling and cream leather in the lounge. Lines of warm light trace every edge, from the ceiling cove to the niches.\n\nStraight or curved: which stone wall would you choose?\n\nWorkspaces — executive office.",
+ "caption": "Stone, walnut & light.\n\nAn executive office built on four materials: a veined light stone behind the desk, warm walnut for the desk and its pedestal, light oak panelling and cream leather in the lounge. Lines of warm light trace every edge, from the ceiling cove to the niches. Last slide: the same palette on a media wall, with light oak, a fluted cream panel and a lit shelf niche.\n\nStraight or curved: which stone wall would you choose?\n\nWorkspaces — executive office.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #executiveoffice #officedesign #officeinterior #luxuryoffice #naturalstone #walnut #oakwood #indirectlighting #materialpalette #workspacedesign",
- "full_caption": "Stone, walnut & light.\n\nAn executive office built on four materials: a veined light stone behind the desk, warm walnut for the desk and its pedestal, light oak panelling and cream leather in the lounge. Lines of warm light trace every edge, from the ceiling cove to the niches.\n\nStraight or curved: which stone wall would you choose?\n\nWorkspaces — executive office.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #executiveoffice #officedesign #officeinterior #luxuryoffice #naturalstone #walnut #oakwood #indirectlighting #materialpalette #workspacedesign",
+ "full_caption": "Stone, walnut & light.\n\nAn executive office built on four materials: a veined light stone behind the desk, warm walnut for the desk and its pedestal, light oak panelling and cream leather in the lounge. Lines of warm light trace every edge, from the ceiling cove to the niches. Last slide: the same palette on a media wall, with light oak, a fluted cream panel and a lit shelf niche.\n\nStraight or curved: which stone wall would you choose?\n\nWorkspaces — executive office.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #executiveoffice #officedesign #officeinterior #luxuryoffice #naturalstone #walnut #oakwood #indirectlighting #materialpalette #workspacedesign",
  "status": "ready",
  "created": "2026-12-11",
  "published_at": null,
@@ -22,6 +24,7 @@
  "permalink": null,
  "checks": [
   "035-2: z03 whole, shown at 75% to fit (not cropped), pixel-identical on the HD slide",
-  "035-3: z02 whole, shown at 75% to fit (not cropped), pixel-identical on the HD slide"
+  "035-3: z02 whole, shown at 75% to fit (not cropped), pixel-identical on the HD slide",
+  "035-4: z01 whole, shown at 75% to fit (not cropped), inscriptions masked: CapCut AI watermark — sparkle; CapCut AI watermark — letters on the ceiling; CapCut AI watermark — descender on the panel; illegible lettering on the glass partition; illegible numbers on the glass partition, pixel-identical on the HD slide"
  ]
 }

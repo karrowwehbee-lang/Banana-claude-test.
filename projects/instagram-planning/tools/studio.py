@@ -25,6 +25,7 @@ IG_TOOLS = REPO / "projects/instagram-lancement/tools"
 sys.path.insert(0, str(IG_TOOLS))
 import compose_feed12 as base                        # noqa: E402
 import compose_v3 as v3                              # noqa: E402
+import clean                                         # noqa: E402  (masks inscriptions, Karen 11 Dec 2026)
 
 W, H, M = base.W, base.H, base.M                     # 2160 × 2700, margin 246
 SRGB = base.SRGB
@@ -103,16 +104,19 @@ def library():
 
 
 def original(rid):
-    """Karen's file as it is, decoded to sRGB for the slide. Files tagged with another colour space (Display P3 from an
-    iPhone or a Mac) are colour-managed into sRGB so they look the same; nothing else is changed."""
+    """Karen's file decoded to sRGB for the slide. Files tagged with another colour space (Display P3 from an iPhone or a
+    Mac) are colour-managed into sRGB so they look the same. Inscriptions listed in content/masks.json (watermarks,
+    codes, stray lettering) are masked in memory; the file on disk is never changed."""
     im = Image.open(REPO / library()[rid]["path"])
     icc = im.info.get("icc_profile")
     if icc:
         src = ImageCms.ImageCmsProfile(io.BytesIO(icc))
         if "srgb" not in ImageCms.getProfileDescription(src).lower():
-            return ImageCms.profileToProfile(im.convert("RGB"), src, ImageCms.createProfile("sRGB"),
-                                             renderingIntent=ImageCms.Intent.RELATIVE_COLORIMETRIC, outputMode="RGB")
-    return im.convert("RGB")
+            im = ImageCms.profileToProfile(im.convert("RGB"), src, ImageCms.createProfile("sRGB"),
+                                           renderingIntent=ImageCms.Intent.RELATIVE_COLORIMETRIC, outputMode="RGB")
+    im = im.convert("RGB")
+    specs = clean.masks().get(rid)
+    return clean.clean(im, specs) if specs else im     # inscriptions masked (Karen, 11 Dec 2026): tools/clean.py
 
 
 def size(rid):
@@ -216,6 +220,9 @@ def render_slides(slides, outdir, stem="slide"):
                 src = src.resize((w, round(src.height * w / src.width)), Image.LANCZOS)
             canvas.paste(src, (x, y))
             assert np.array_equal(np.asarray(canvas)[y:y + src.height, x:x + src.width], np.asarray(src))
+            masked = clean.masks().get(rid)
+            if masked:
+                note += ", inscriptions masked: " + "; ".join(m["what"] for m in masked)
             checks.append(f"{stem}-{i}: {rid} whole, {note}, pixel-identical on the HD slide")
         out = outdir / f"{i}.jpg"
         canvas.resize((1080, 1350), Image.LANCZOS).save(out, quality=95, icc_profile=SRGB, optimize=True)

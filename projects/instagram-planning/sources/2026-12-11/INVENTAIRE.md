@@ -4,7 +4,7 @@ Copies exactes au bit près des fichiers envoyés (IMG_8708, IMG_8698, IMG_8697)
 
 | Fichier | Id | Envoyé comme | Contenu | Écran | Remarques |
 |---|---|---|---|---|---|
-| 01.jpg | z01 | IMG_8708.jpeg | Mur TV : panneaux chêne clair, panneau cannelé crème encadré de LED, niche à étagères éclairée, cloison vitrée | éteint | **EN ATTENTE** : filigrane « CapCut AI » en haut à gauche et texte illisible sur la cloison vitrée. Non publiée tant que Karen n'a pas envoyé une version sans filigrane ou décidé autrement (jamais recadrée ni retouchée sans son accord). |
+| 01.jpg | z01 | IMG_8708.jpeg | Mur TV : panneaux chêne clair, panneau cannelé crème encadré de LED, niche à étagères éclairée, cloison vitrée | éteint | **Utilisée (post 035, slide 4)** : le filigrane « CapCut AI » et le texte de la cloison vitrée sont masqués à la génération (content/masks.json), selon la consigne de Karen du 11 déc. 2026. Le fichier 01.jpg reste l'original, inchangé. |
 | 02.jpg | z02 | IMG_8698.jpeg | Bureau de direction, vue d'angle : mur de pierre veinée cintré, crédence éclairée, bureau noyer, salon crème, baies vitrées | — | Visuel de concept (vue sur ville). |
 | 03.jpg | z03 | IMG_8697.jpeg | Bureau de direction, vue frontale : mur de pierre encadré de niches noyer éclairées, bureau sculptural, salon crème | — | Visuel de concept (vue sur ville). |
 

@@ -22,7 +22,7 @@
  "media_id": null,
  "permalink": null,
  "checks": [
-  "034-2: h02 whole, shown at 95% to fit (not cropped), pixel-identical on the HD slide",
-  "034-3: h03 whole, shown at 79% to fit (not cropped), pixel-identical on the HD slide"
+  "034-2: h02 whole, shown at 95% to fit (not cropped), inscriptions masked: view tab: section number Coupe 354; view tab: section number Coupe 355; view tab: section number Coupe 356; view tab: section number Coupe 357; view tab: section number Coupe 358; view tab: section number Coupe 359; view tab: section number Coupe 360, pixel-identical on the HD slide",
+  "034-3: h03 whole, shown at 79% to fit (not cropped), inscriptions masked: title bar: file path with personal and client names; viewport overlay: object names and ids; node editor breadcrumb: object name and id; node editor breadcrumb over the nodes: object name and id; outliner: imported object names and codes, pixel-identical on the HD slide"
  ]
 }

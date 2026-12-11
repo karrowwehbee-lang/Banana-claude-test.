@@ -33,6 +33,13 @@ retail renders follow the rules above (inner slides; retail every two weeks). Ne
   pixel by pixel; never cropped, retouched, recoloured, upscaled or generated. Images 02/03 of the children's folder
   were confirmed as KAÏRA renders by Karen on 16 Nov 2026.
 - Renders with a TV screen switched on (flag `tv_on`): never as a cover; at most as an inner slide when useful.
+- **No inscriptions (Karen, 11 Dec 2026):** « ne jamais laisser apparaître les mentions, inscriptions ou codes techniques
+  visibles sur les visuels (notamment les mentions CapCut ou les codes) ; il faut les supprimer ou les masquer proprement
+  avant toute publication. » Watermarks (CapCut AI…), file paths, object names and ids, section numbers and stray AI
+  lettering are masked before publication through `content/masks.json` (`tools/clean.py`): the masks are applied in
+  memory when the slide is rendered, the original file never changes, and `post.json` lists each mask in its checks.
+  Every new image is checked by OCR (`tesseract`) and by eye before its post is written. Design signage that belongs to
+  the project (a salon's illuminated name) and plan dimensions are part of the design and stay.
 
 ## No repetition
 - A render is not used as a cover again within 60 days, nor in any slot within 21 days (history.json + queue).

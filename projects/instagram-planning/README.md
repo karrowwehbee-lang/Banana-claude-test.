@@ -36,4 +36,8 @@ See `launch/README.md`.
 2. Write `sources/<YYYY-MM-DD>/meta.json`: `{"01.jpg": {"id": "x01", "project": "…", "space": "…", "tv_on": false}}`
    (`"inspiration": true` keeps an image out), then rebuild the library: `python3 tools/studio.py --library`.
 3. Run `python3 tools/coverage.py`: the new renders appear as not yet planned until a post carries them.
+   Check each image for watermarks, codes and stray lettering (OCR with `tesseract`, then by eye) and add the masks to
+   `content/masks.json` (box in the original's pixels, `method` horizontal or vertical, `polarity` dark for dark text);
+   see STRATEGY.md, "No inscriptions".
+   Tools (install once per new container): `pip install opencv-python-headless` and `apt-get install -y tesseract-ocr`.
 4. Write the specs, render, check, send Karen the previews; they go out at the earliest 24 h later, in rotation.
