@@ -25,11 +25,11 @@
  "caption": "Soft arches.\n\nA beauty salon in cream and taupe: arched mirrors lit along their edge, a manicure corner with polish displayed in an arched niche, pedicure and shampoo side by side under a wave of backlit shelving, and a reception with a stone counter and a curved sofa.\n\nInterior design & 3D visualization by KAÏRA Interior Design.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #beautysalon #salondesign #saloninterior #nailsalon #nailbar #commercialdesign #archdesign #softminimalism #3dvisualization #interiorrender",
  "full_caption": "Soft arches.\n\nA beauty salon in cream and taupe: arched mirrors lit along their edge, a manicure corner with polish displayed in an arched niche, pedicure and shampoo side by side under a wave of backlit shelving, and a reception with a stone counter and a curved sofa.\n\nInterior design & 3D visualization by KAÏRA Interior Design.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #beautysalon #salondesign #saloninterior #nailsalon #nailbar #commercialdesign #archdesign #softminimalism #3dvisualization #interiorrender",
- "status": "ready",
+ "status": "published",
  "created": "2026-11-16",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-12T17:39:06Z",
+ "media_id": "17932431588430001",
+ "permalink": "https://www.instagram.com/p/Dg23Alzjqiu/",
  "checks": [
   "028-1: s12 whole, 100 %, pixel-identical on the HD slide",
   "028-2: s08 whole, 100 %, pixel-identical on the HD slide",
@@ -38,5 +38,16 @@
   "028-5: s10 whole, 100 %, inscriptions masked: Salon illuminated name sign, letters and halo (Karen, 11 Dec 2026: mask the 028 sign) — 'a' cut by the left edge; Salon illuminated name sign, letters and halo (Karen, 11 Dec 2026: mask the 028 sign) — 'te' cut by the left edge, pixel-identical on the HD slide",
   "028-6: s11 whole, 100 %, inscriptions masked: Salon illuminated name sign, letters and halo (Karen, 11 Dec 2026: mask the 028 sign), pixel-identical on the HD slide",
   "028-7: s14 whole, 100 %, inscriptions masked: Salon illuminated name sign, letters and halo (Karen, 11 Dec 2026: mask the 028 sign) — beside the figure, stops above her shoulder, pixel-identical on the HD slide"
- ]
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/028_soft-arches/1.jpg",
+  "2.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/028_soft-arches/2.jpg",
+  "3.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/028_soft-arches/3.jpg",
+  "4.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/028_soft-arches/4.jpg",
+  "5.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/028_soft-arches/5.jpg",
+  "6.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/028_soft-arches/6.jpg",
+  "7.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/028_soft-arches/7.jpg",
+  "8.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/028_soft-arches/8.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)"
 }
