@@ -114,3 +114,15 @@ today (2,531 on 29 Nov): the base keeps shrinking. Daily account reach: 70 on 5 
 two Reels a week (Wed and Fri), without reordering the items Karen has already previewed (the week of 6–12 Dec has one
 Reel, 029). Lesson: a day without a post drops reach to almost nothing — the daily run must not be skipped. No hashtag
 change (no per-hashtag data). Next 7 days (025–031) rendered and previewed; queue holds 10 ready items, to 15 Dec.
+
+**13 Dec 2026 (weekly review — posts 025–028, 6–12 Dec; no post on 8, 9 and 10 Dec: the publishing action was blocked
+by a missing permission, added on 11 Dec).** Reach per post: Reel 024 *Light oak, black lines* (5 Dec) best, 74 accounts
+and 94 views after a week; single image 027 *The executive floor* 33; carousels 025 *Olive, walnut & cognac* 25 and
+026 *The appliance hall* 22 (1 comment, a repost request); 028 *Soft arches* 11 after < 1 day. One like per post, no saves,
+no shares, no follows or profile visits attributed to a post. +17 new followers over the week, but the profile shows 2,093
+followers today (2,185 on 6 Dec). Daily account reach: 20 and 17 on 6–7 Dec, 8, 10 and 5 on the three days without a
+post, back to 24 on 11 and 12 Dec. **Decision:** Reels still reach ≈ 3× carousels (74 vs 23): from 036 on, the new specs
+carry two Reels a week (Wed and Fri, first on 23 and 25 Dec), as decided on 6 Dec; the week of 13–19 Dec keeps its
+single Reel (029, today) because Karen has already previewed it in this order. Lesson: the three blocked days cut reach
+to a third — a working daily run matters more than any format change. No hashtag change (no per-hashtag data). Next
+7 days (029–035, 13–19 Dec) rendered and previewed; queue holds 7 ready items.
