@@ -20,15 +20,24 @@
  "caption": "The villa, on plan.\n\nThe rooms you have followed here, seen from above: on the ground floor the living room, the dining room and the guest bedroom; upstairs the lounge and the master bedroom. Every render starts here, with a plan drawn to the centimetre.\n\nSwipe to see both floors, the dimensioned plan and our first notes on it.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #floorplan #3dfloorplan #spaceplanning #interiorlayout #technicaldrawing #villadesign #designprocess #residentialdesign #interiordetails",
  "full_caption": "The villa, on plan.\n\nThe rooms you have followed here, seen from above: on the ground floor the living room, the dining room and the guest bedroom; upstairs the lounge and the master bedroom. Every render starts here, with a plan drawn to the centimetre.\n\nSwipe to see both floors, the dimensioned plan and our first notes on it.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #floorplan #3dfloorplan #spaceplanning #interiorlayout #technicaldrawing #villadesign #designprocess #residentialdesign #interiordetails",
- "status": "ready",
+ "status": "published",
  "created": "2026-11-16",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-14T17:38:27Z",
+ "media_id": "17966350529999031",
+ "permalink": "https://www.instagram.com/p/Dg8AhbHDi0z/",
  "checks": [
   "030-2: p-rdc-amenagement whole, 100 %, pixel-identical on the HD slide",
   "030-3: p-etage1-amenagement whole, 100 %, pixel-identical on the HD slide",
   "030-4: p-rdc-cote-2D whole, 100 %, pixel-identical on the HD slide",
   "030-5: h01 whole, 100 %, pixel-identical on the HD slide"
- ]
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/030_the-villa-on-plan/1.jpg",
+  "2.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/030_the-villa-on-plan/2.jpg",
+  "3.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/030_the-villa-on-plan/3.jpg",
+  "4.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/030_the-villa-on-plan/4.jpg",
+  "5.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/030_the-villa-on-plan/5.jpg",
+  "6.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/030_the-villa-on-plan/6.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)"
 }
