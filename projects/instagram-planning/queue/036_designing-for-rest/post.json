@@ -1,0 +1,31 @@
+{
+ "id": "036",
+ "slug": "designing-for-rest",
+ "pillar": "Process",
+ "kind": "carousel",
+ "renders": [
+  "chambre-principale-01",
+  "chambre-principale-03",
+  "chambre-amis-01"
+ ],
+ "files": [
+  "1.jpg",
+  "2.jpg",
+  "3.jpg",
+  "4.jpg",
+  "5.jpg"
+ ],
+ "caption": "Designing for rest.\n\nIn a bedroom we start with one wall: here a dark veined marble band, lit between cream panels and oak, behind a rounded upholstered headboard; in the guest room, vertical oak slats and opal pendants. Light comes from the edges, the textures stay soft and the palette stays short.\n\nSave it for your own bedroom project.\n\nInterior design & 3D visualization by KAÏRA Interior Design.",
+ "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #bedroomdesign #masterbedroom #luxurybedroom #calminteriors #upholsteredheadboard #marble #oakwood #indirectlighting #quietluxury #villadesign",
+ "full_caption": "Designing for rest.\n\nIn a bedroom we start with one wall: here a dark veined marble band, lit between cream panels and oak, behind a rounded upholstered headboard; in the guest room, vertical oak slats and opal pendants. Light comes from the edges, the textures stay soft and the palette stays short.\n\nSave it for your own bedroom project.\n\nInterior design & 3D visualization by KAÏRA Interior Design.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #bedroomdesign #masterbedroom #luxurybedroom #calminteriors #upholsteredheadboard #marble #oakwood #indirectlighting #quietluxury #villadesign",
+ "status": "ready",
+ "created": "2026-12-15",
+ "published_at": null,
+ "media_id": null,
+ "permalink": null,
+ "checks": [
+  "036-2: chambre-principale-01 whole, 100 %, pixel-identical on the HD slide",
+  "036-3: chambre-principale-03 whole, 100 %, pixel-identical on the HD slide",
+  "036-4: chambre-amis-01 whole, 100 %, pixel-identical on the HD slide"
+ ]
+}

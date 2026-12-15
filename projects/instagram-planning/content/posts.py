@@ -623,3 +623,53 @@ P(id="035", slug="stone-walnut-and-light", pillar="Materials", kind="carousel", 
           "you choose?\n\nWorkspaces — executive office.",
   hashtags=" ".join(CORE + ["#executiveoffice", "#officedesign", "#officeinterior", "#luxuryoffice", "#naturalstone",
                             "#walnut", "#oakwood", "#indirectlighting", "#materialpalette", "#workspacedesign"]))
+
+# 036 — Villa — studio philosophy (Sun): designing a bedroom (renders last used 13–14 Nov, reel 003 / carousel 004)
+P(id="036", slug="designing-for-rest", pillar="Process", kind="carousel",
+  renders=["chambre-principale-01", "chambre-principale-03", "chambre-amis-01"],
+  build=lambda S: [
+      S.solid("choc", "Studio philosophy", "Designing<br>for rest", "How we draw a bedroom.", foot="Swipe"),
+      S.render_slide("chambre-principale-01", "white", "Master bedroom — a dark marble band, lit between panels", "02 / 05"),
+      S.render_slide("chambre-principale-03", "white", "The same room from the window, a cove of light all around", "03 / 05"),
+      S.render_slide("chambre-amis-01", "white", "Guest bedroom — oak slats and opal pendants", "04 / 05"),
+      S.numbered("white", "Studio philosophy", "What we keep", [
+          ("One quiet wall", "The headboard wall carries the room: stone, panels or slats."),
+          ("Light from the edges", "Coves and backlit panels rather than one central fitting."),
+          ("Soft to the touch", "Upholstered headboards and benches, linen and wool."),
+          ("A short palette", "Oak, stone and fabric, repeated from wall to wall.")], size_t=80, pg="05 / 05")],
+  caption="Designing for rest.\n\nIn a bedroom we start with one wall: here a dark veined marble band, lit between cream "
+          "panels and oak, behind a rounded upholstered headboard; in the guest room, vertical oak slats and opal "
+          "pendants. Light comes from the edges, the textures stay soft and the palette stays short.\n\n"
+          "Save it for your own bedroom project.\n\nInterior design & 3D visualization by KAÏRA Interior Design.",
+  hashtags=" ".join(CORE + ["#bedroomdesign", "#masterbedroom", "#luxurybedroom", "#calminteriors",
+                            "#upholsteredheadboard", "#marble", "#oakwood", "#indirectlighting", "#quietluxury",
+                            "#villadesign"]))
+
+# 037 — Residential — project (Mon): dining, living, kitchen, entrance (n06 last used 19 Nov; r13, r20, r21 launch
+# renders of 11 Nov, more than 30 days). No claim that the four rooms are one house.
+P(id="037", slug="soft-grey-bold-art", pillar="Project", kind="carousel", renders=["n06", "r13", "r20", "r21"],
+  build=lambda S: [
+      S.cover("n06", "white", "Residential Interiors", "Soft grey,<br>bold art", "Dining room"),
+      S.render_slide("r13", "white", "Living room — modular sofas, an arched sideboard, the stair beyond", "02 / 05"),
+      S.render_slide("r20", "white", "Kitchen — a veined stone island under a cove of light", "03 / 05"),
+      S.render_slide("r21", "white", "Entrance — walnut panelling and an arched cream sideboard", "04 / 05"),
+      S.numbered("olive", "Design notes", "The thread", [
+          ("A quiet base", "Pale walls, light floors, cream units."),
+          ("Art that leads", "One strong canvas per room sets the colours."),
+          ("Arches", "The same arched doors on the sideboards."),
+          ("Lines of light", "A recessed LED line traces each ceiling.")], size_t=80, pg="05 / 05")],
+  caption="Soft grey, bold art.\n\nA dining room in pale grey and white marble, with black-framed chairs under a geometric "
+          "canvas; a living room of modular sofas, an arched sideboard and the white stair beyond; a cream kitchen around "
+          "a veined stone island; an entrance in walnut panelling. In each room, one strong artwork sets the colours.\n\n"
+          "Swipe through the four rooms: which one would you live in?",
+  hashtags=" ".join(CORE + ["#residentialdesign", "#contemporaryinterior", "#livingroomdesign", "#diningroom",
+                            "#kitchendesign", "#entrancehall", "#artininteriors", "#walnut", "#indirectlighting"]))
+
+# 038 — Rooftop Bar & Lounge — detail (Tue): the lounge (n08, last used 15 Nov as an inner slide of 005)
+P(id="038", slug="facing-the-skyline", pillar="Detail", kind="image", renders=["n08"],
+  build=lambda S: [S.cover("n08", "white", "Rooftop Bar &amp; Lounge", "Facing<br>the skyline", "Detail")],
+  caption="Facing the skyline.\n\nWoven armchairs with cream cushions, a bar clad in walnut battens and topped with green "
+          "marble, a line of light under the counter and another around the ceiling. White marble underfoot, the city "
+          "all around.\n\nRooftop bar & lounge. Interior design & 3D visualization by KAÏRA Interior Design.",
+  hashtags=" ".join(CORE + ["#rooftopbar", "#rooftoplounge", "#hospitalitydesign", "#bardesign", "#loungedesign",
+                            "#walnut", "#greenmarble", "#indirectlighting", "#cityview", "#outdoorliving"]))
