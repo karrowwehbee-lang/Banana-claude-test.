@@ -15,13 +15,19 @@
  "caption": "Clouds & a bear.\n\nTwo more rooms from our children's collection: soft beige with backlit clouds above a rounded, upholstered headboard and bunny-ear chairs; olive velvet under a framed, backlit bear, with fluted panels and terracotta lights.\n\nInterior design & 3D visualization by KAÏRA Interior Design.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #kidsroomdesign #childrensroom #kidsinterior #kidsbedroom #playfulinteriors #bespokefurniture #3dvisualization #interiorrender #archviz",
  "full_caption": "Clouds & a bear.\n\nTwo more rooms from our children's collection: soft beige with backlit clouds above a rounded, upholstered headboard and bunny-ear chairs; olive velvet under a framed, backlit bear, with fluted panels and terracotta lights.\n\nInterior design & 3D visualization by KAÏRA Interior Design.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #kidsroomdesign #childrensroom #kidsinterior #kidsbedroom #playfulinteriors #bespokefurniture #3dvisualization #interiorrender #archviz",
- "status": "ready",
+ "status": "published",
  "created": "2026-11-16",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-15T17:38:12Z",
+ "media_id": "18120580210887730",
+ "permalink": "https://www.instagram.com/p/Dg-lTEuCIxM/",
  "checks": [
   "031-1: k03 whole, 100 %, pixel-identical on the HD slide",
   "031-2: k02 whole, 100 %, pixel-identical on the HD slide"
- ]
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/031_clouds-and-a-bear/1.jpg",
+  "2.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/031_clouds-and-a-bear/2.jpg",
+  "3.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/031_clouds-and-a-bear/3.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)"
 }
