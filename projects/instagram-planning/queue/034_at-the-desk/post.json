@@ -16,13 +16,20 @@
  "caption": "At the desk.\n\nBefore every render there is a model: walls, joinery and openings drawn in Revit, then materials, light and camera set in Blender. What you see on our page starts on these screens.\n\nInterior design & 3D visualization by KAÏRA Interior Design.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #behindthescenes #workinprogress #designprocess #revit #blender3d #3dmodeling #3dvisualization #archviz #studiolife",
  "full_caption": "At the desk.\n\nBefore every render there is a model: walls, joinery and openings drawn in Revit, then materials, light and camera set in Blender. What you see on our page starts on these screens.\n\nInterior design & 3D visualization by KAÏRA Interior Design.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #behindthescenes #workinprogress #designprocess #revit #blender3d #3dmodeling #3dvisualization #archviz #studiolife",
- "status": "ready",
+ "status": "published",
  "created": "2026-11-16",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-18T17:38:36Z",
+ "media_id": "18130415309010725",
+ "permalink": "https://www.instagram.com/p/DhGTuH7Dt15/",
  "checks": [
   "034-2: h02 whole, shown at 95% to fit (not cropped), inscriptions masked: view tab: section number Coupe 354; view tab: section number Coupe 355; view tab: section number Coupe 356; view tab: section number Coupe 357; view tab: section number Coupe 358; view tab: section number Coupe 359; view tab: section number Coupe 360, pixel-identical on the HD slide",
   "034-3: h03 whole, shown at 79% to fit (not cropped), inscriptions masked: title bar: file path with personal and client names; viewport overlay: object names and ids; node editor breadcrumb: object name and id; node editor breadcrumb over the nodes: object name and id; outliner: imported object names and codes, pixel-identical on the HD slide"
- ]
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/034_at-the-desk/1.jpg",
+  "2.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/034_at-the-desk/2.jpg",
+  "3.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/034_at-the-desk/3.jpg",
+  "4.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/034_at-the-desk/4.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)"
 }
