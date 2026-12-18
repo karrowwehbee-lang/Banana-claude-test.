@@ -673,3 +673,50 @@ P(id="038", slug="facing-the-skyline", pillar="Detail", kind="image", renders=["
           "all around.\n\nRooftop bar & lounge. Interior design & 3D visualization by KAÏRA Interior Design.",
   hashtags=" ".join(CORE + ["#rooftopbar", "#rooftoplounge", "#hospitalitydesign", "#bardesign", "#loungedesign",
                             "#walnut", "#greenmarble", "#indirectlighting", "#cityview", "#outdoorliving"]))
+
+# ---- 18 Dec 2026: buffer refill (4 ready left). From the 13 Dec review: two Reels a week, Wed and Fri. ----
+
+# 039 — Villa — Reel (Wed 23 Dec): light in the villa (renders last used 12–23 Nov; none used as a cover since)
+P(id="039", slug="villa-in-light-reel", pillar="Reel", kind="reel",
+  renders=["etage1-sejour-09", "etage1-sejour-04", "etage1-sejour-06", "etage1-sejour-08", "rdc-salon-01", "rdc-salon-09"],
+  reel=dict(kick="Villa", title="The villa,<br>in light", scenes=[
+      ("etage1-sejour-09", "A cove of light around the ceiling"), ("etage1-sejour-04", "Oak shelving, lit shelf by shelf"),
+      ("etage1-sejour-06", "Oak double doors, glass inserts"), ("etage1-sejour-08", "A red-and-white canvas by the door"),
+      ("rdc-salon-01", "A veined marble column, a lit oak wall"), ("rdc-salon-09", "Dining under a sculptural pendant")]),
+  caption="The villa, in light.\n\nA cove of warm light around each ceiling, oak shelving lit shelf by shelf, oak double "
+          "doors with glass inserts, a veined marble column on the ground floor and a sculptural pendant over the dining "
+          "table. The light comes from the architecture, not from the fixtures.\n\nSave it for your own home project.",
+  hashtags=" ".join(CORE + ["#villadesign", "#livingroomdesign", "#lightingdesign", "#indirectlighting", "#oakwood",
+                            "#marble", "#bespokeshelving", "#3dvisualization", "#interiorrender", "#archviz"]))
+
+# 040 — Workspaces — design notes (Thu 24 Dec): light inside the joinery (o01/o02 last used 1 Dec, b03/b05 29 Nov;
+# solid cover, so no render is used as a cover)
+P(id="040", slug="light-inside-the-joinery", pillar="Design notes", kind="carousel", renders=["o01", "o02", "b05", "b03"],
+  build=lambda S: [
+      S.solid("olive", "Design notes", "Light inside<br>the joinery", "Shelving that lights the room.", foot="Swipe"),
+      S.render_slide("o01", "white", "Private office — the stone-backed niche, unlit", "02 / 06"),
+      S.render_slide("o02", "white", "The same niche lit: an LED line under each shelf", "03 / 06"),
+      S.render_slide("b05", "white", "Boardroom — lit walnut shelving beside the window", "04 / 06"),
+      S.render_slide("b03", "white", "The end wall — lit shelving against green marble", "05 / 06"),
+      S.numbered("white", "Design notes", "What we keep", [
+          ("Hidden sources", "LED lines tucked under each shelf, never in sight."),
+          ("A backdrop", "Stone or marble behind the shelves catches the light."),
+          ("Warm white", "The same warm tone as the rest of the room."),
+          ("Two moods", "Off for work, on for the evening and for guests.")], size_t=80, pg="06 / 06")],
+  caption="Light inside the joinery.\n\nIn these offices, the shelving is also the lighting: an LED line under each shelf, "
+          "a stone or green marble back that catches it, walnut all around. Unlit, the niche is quiet; lit, it becomes "
+          "the warmest wall of the room.\n\nSave it for your next office project.",
+  hashtags=" ".join(CORE + ["#officedesign", "#workspacedesign", "#officeinterior", "#lightingdesign", "#ledlighting",
+                            "#indirectlighting", "#bespokefurniture", "#joinerydesign", "#walnut", "#greenmarble"]))
+
+# 041 — Residential — Reel (Fri 25 Dec): the green kitchen (g08 never a cover; g09, cover of 018 on 28 Nov, last scene)
+P(id="041", slug="green-kitchen-reel", pillar="Reel", kind="reel", renders=["g08", "g07", "g12", "g11", "g10", "g09"],
+  reel=dict(kick="Residential Interiors", title="A kitchen<br>in forest green", scenes=[
+      ("g08", "The whole run, fridge to sink"), ("g07", "Built-in ovens, a lit glazed cabinet"),
+      ("g12", "The range wall under a slim hood"), ("g11", "Sink corner, white veined splashback"),
+      ("g10", "The island, green fronts and a white top"), ("g09", "Tall units, brass handles")]),
+  caption="A kitchen in forest green.\n\nForest green fronts with brass handles, glazed wall cabinets lit from within, "
+          "built-in ovens, a range under a slim hood and a white veined splashback, with an island in the same green.\n\n"
+          "Would you choose green for your kitchen? Interior design & 3D visualization by KAÏRA Interior Design.",
+  hashtags=" ".join(CORE + ["#kitchendesign", "#greenkitchen", "#luxurykitchen", "#kitchenisland", "#brasshardware",
+                            "#customcabinetry", "#residentialdesign", "#3dvisualization", "#interiorrender", "#archviz"]))

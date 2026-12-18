@@ -1,0 +1,34 @@
+{
+ "id": "040",
+ "slug": "light-inside-the-joinery",
+ "pillar": "Design notes",
+ "kind": "carousel",
+ "renders": [
+  "o01",
+  "o02",
+  "b05",
+  "b03"
+ ],
+ "files": [
+  "1.jpg",
+  "2.jpg",
+  "3.jpg",
+  "4.jpg",
+  "5.jpg",
+  "6.jpg"
+ ],
+ "caption": "Light inside the joinery.\n\nIn these offices, the shelving is also the lighting: an LED line under each shelf, a stone or green marble back that catches it, walnut all around. Unlit, the niche is quiet; lit, it becomes the warmest wall of the room.\n\nSave it for your next office project.",
+ "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #officedesign #workspacedesign #officeinterior #lightingdesign #ledlighting #indirectlighting #bespokefurniture #joinerydesign #walnut #greenmarble",
+ "full_caption": "Light inside the joinery.\n\nIn these offices, the shelving is also the lighting: an LED line under each shelf, a stone or green marble back that catches it, walnut all around. Unlit, the niche is quiet; lit, it becomes the warmest wall of the room.\n\nSave it for your next office project.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #officedesign #workspacedesign #officeinterior #lightingdesign #ledlighting #indirectlighting #bespokefurniture #joinerydesign #walnut #greenmarble",
+ "status": "ready",
+ "created": "2026-12-18",
+ "published_at": null,
+ "media_id": null,
+ "permalink": null,
+ "checks": [
+  "040-2: o01 whole, 100 %, pixel-identical on the HD slide",
+  "040-3: o02 whole, 100 %, pixel-identical on the HD slide",
+  "040-4: b05 whole, 100 %, pixel-identical on the HD slide",
+  "040-5: b03 whole, 100 %, pixel-identical on the HD slide"
+ ]
+}
