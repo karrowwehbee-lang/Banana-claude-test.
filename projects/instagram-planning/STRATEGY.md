@@ -126,3 +126,15 @@ carry two Reels a week (Wed and Fri, first on 23 and 25 Dec), as decided on 6 De
 single Reel (029, today) because Karen has already previewed it in this order. Lesson: the three blocked days cut reach
 to a third — a working daily run matters more than any format change. No hashtag change (no per-hashtag data). Next
 7 days (029–035, 13–19 Dec) rendered and previewed; queue holds 7 ready items.
+
+**20 Dec 2026 (weekly review — posts 029–034, 13–18 Dec; no post on 19 Dec: the daily run fired while another task was
+being finished and was not carried out, so 035 moves to 20 Dec and the queue shifts by one day).** Reel 029 *The
+barbershop, walk-through* 127 accounts and 159 views (4 likes), the best result since the launch; carousels 031 *Clouds &
+a bear* 25 and 032 *Cream & white marble* 24 (weakest). Windsor returns no statistics for 030 *The villa, on plan*, 033 *Two
+salons, from above* and 034 *At the desk* (to check in the app). No saves, shares or comments; 1–4 likes per post. +16 new
+followers over the week, but the profile shows 2,013 followers today (2,093 on 13 Dec). Daily account reach: 110 on 14 Dec,
+the day after the Reel, 14–33 on the other days, 7 on 19 Dec without a post. **Decision:** Reels reach ≈ 5× carousels (127
+vs ≈ 25): keep two Reels a week; the week of 20–26 Dec carries two (039 Thu 24, 041 Sat 26, one day later than planned
+because of the missed post), in the order Karen previewed. Lesson: one Reel lifts the whole account for a day, one missed
+day drops it to almost nothing. No hashtag change (no per-hashtag data). Next 7 days (035–041, 20–26 Dec) rendered and
+previewed; queue holds 7 ready items.
