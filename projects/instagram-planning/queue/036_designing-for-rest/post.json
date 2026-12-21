@@ -18,14 +18,22 @@
  "caption": "Designing for rest.\n\nIn a bedroom we start with one wall: here a dark veined marble band, lit between cream panels and oak, behind a rounded upholstered headboard; in the guest room, vertical oak slats and opal pendants. Light comes from the edges, the textures stay soft and the palette stays short.\n\nSave it for your own bedroom project.\n\nInterior design & 3D visualization by KAÏRA Interior Design.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #bedroomdesign #masterbedroom #luxurybedroom #calminteriors #upholsteredheadboard #marble #oakwood #indirectlighting #quietluxury #villadesign",
  "full_caption": "Designing for rest.\n\nIn a bedroom we start with one wall: here a dark veined marble band, lit between cream panels and oak, behind a rounded upholstered headboard; in the guest room, vertical oak slats and opal pendants. Light comes from the edges, the textures stay soft and the palette stays short.\n\nSave it for your own bedroom project.\n\nInterior design & 3D visualization by KAÏRA Interior Design.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #bedroomdesign #masterbedroom #luxurybedroom #calminteriors #upholsteredheadboard #marble #oakwood #indirectlighting #quietluxury #villadesign",
- "status": "ready",
+ "status": "published",
  "created": "2026-12-15",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-21T18:34:39Z",
+ "media_id": "18123192361809261",
+ "permalink": "https://www.instagram.com/p/DhOIg_EDhOx/",
  "checks": [
   "036-2: chambre-principale-01 whole, 100 %, pixel-identical on the HD slide",
   "036-3: chambre-principale-03 whole, 100 %, pixel-identical on the HD slide",
   "036-4: chambre-amis-01 whole, 100 %, pixel-identical on the HD slide"
- ]
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/036_designing-for-rest/1.jpg",
+  "2.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/036_designing-for-rest/2.jpg",
+  "3.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/036_designing-for-rest/3.jpg",
+  "4.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/036_designing-for-rest/4.jpg",
+  "5.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/036_designing-for-rest/5.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)"
 }

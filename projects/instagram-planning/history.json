@@ -478,6 +478,19 @@
         "z02",
         "z01"
       ]
+    },
+    {
+      "id": "036",
+      "slug": "designing-for-rest",
+      "kind": "carousel",
+      "media_id": "18123192361809261",
+      "permalink": "https://www.instagram.com/p/DhOIg_EDhOx/",
+      "published_at": "2026-12-21T18:34:39Z",
+      "renders": [
+        "chambre-principale-01",
+        "chambre-principale-03",
+        "chambre-amis-01"
+      ]
     }
   ]
 }
