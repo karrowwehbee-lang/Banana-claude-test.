@@ -19,15 +19,23 @@
  "caption": "Soft grey, bold art.\n\nA dining room in pale grey and white marble, with black-framed chairs under a geometric canvas; a living room of modular sofas, an arched sideboard and the white stair beyond; a cream kitchen around a veined stone island; an entrance in walnut panelling. In each room, one strong artwork sets the colours.\n\nSwipe through the four rooms: which one would you live in?",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #residentialdesign #contemporaryinterior #livingroomdesign #diningroom #kitchendesign #entrancehall #artininteriors #walnut #indirectlighting",
  "full_caption": "Soft grey, bold art.\n\nA dining room in pale grey and white marble, with black-framed chairs under a geometric canvas; a living room of modular sofas, an arched sideboard and the white stair beyond; a cream kitchen around a veined stone island; an entrance in walnut panelling. In each room, one strong artwork sets the colours.\n\nSwipe through the four rooms: which one would you live in?\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #residentialdesign #contemporaryinterior #livingroomdesign #diningroom #kitchendesign #entrancehall #artininteriors #walnut #indirectlighting",
- "status": "ready",
+ "status": "published",
  "created": "2026-12-15",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-22T17:38:47Z",
+ "media_id": "17961973977332924",
+ "permalink": "https://www.instagram.com/p/DhQm7GXDQR8/",
  "checks": [
   "037-1: n06 whole, 100 %, pixel-identical on the HD slide",
   "037-2: r13 whole, 100 %, pixel-identical on the HD slide",
   "037-3: r20 whole, 100 %, pixel-identical on the HD slide",
   "037-4: r21 whole, 100 %, pixel-identical on the HD slide"
- ]
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/037_soft-grey-bold-art/1.jpg",
+  "2.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/037_soft-grey-bold-art/2.jpg",
+  "3.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/037_soft-grey-bold-art/3.jpg",
+  "4.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/037_soft-grey-bold-art/4.jpg",
+  "5.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/037_soft-grey-bold-art/5.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)"
 }

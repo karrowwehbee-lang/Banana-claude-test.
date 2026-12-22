@@ -491,6 +491,20 @@
         "chambre-principale-03",
         "chambre-amis-01"
       ]
+    },
+    {
+      "id": "037",
+      "slug": "soft-grey-bold-art",
+      "kind": "carousel",
+      "media_id": "17961973977332924",
+      "permalink": "https://www.instagram.com/p/DhQm7GXDQR8/",
+      "published_at": "2026-12-22T17:38:47Z",
+      "renders": [
+        "n06",
+        "r13",
+        "r20",
+        "r21"
+      ]
     }
   ]
 }
