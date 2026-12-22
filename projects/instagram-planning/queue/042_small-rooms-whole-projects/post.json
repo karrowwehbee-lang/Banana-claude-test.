@@ -1,0 +1,34 @@
+{
+ "id": "042",
+ "slug": "small-rooms-whole-projects",
+ "pillar": "Process",
+ "kind": "carousel",
+ "renders": [
+  "k04",
+  "k06",
+  "k05",
+  "k01"
+ ],
+ "files": [
+  "1.jpg",
+  "2.jpg",
+  "3.jpg",
+  "4.jpg",
+  "5.jpg",
+  "6.jpg"
+ ],
+ "caption": "Small rooms, whole projects.\n\nA child's room gets the full studio process: one idea to build the room around, a dimensioned layout, 3D views of every wall, and drawings for each bespoke piece, from the scalloped headboards to the lit arched niches and the low open shelves.\n\nPlanning a nursery or a child's room? Send us a message.",
+ "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #kidsroomdesign #childrensroom #nurserydesign #kidsbedroom #kidsinterior #bespokefurniture #joinerydesign #interiordesignservices #3dvisualization",
+ "full_caption": "Small rooms, whole projects.\n\nA child's room gets the full studio process: one idea to build the room around, a dimensioned layout, 3D views of every wall, and drawings for each bespoke piece, from the scalloped headboards to the lit arched niches and the low open shelves.\n\nPlanning a nursery or a child's room? Send us a message.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #kidsroomdesign #childrensroom #nurserydesign #kidsbedroom #kidsinterior #bespokefurniture #joinerydesign #interiordesignservices #3dvisualization",
+ "status": "ready",
+ "created": "2026-12-22",
+ "published_at": null,
+ "media_id": null,
+ "permalink": null,
+ "checks": [
+  "042-2: k04 whole, 100 %, pixel-identical on the HD slide",
+  "042-3: k06 whole, 100 %, pixel-identical on the HD slide",
+  "042-4: k05 whole, 100 %, pixel-identical on the HD slide",
+  "042-5: k01 whole, 100 %, pixel-identical on the HD slide"
+ ]
+}

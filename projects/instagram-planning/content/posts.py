@@ -720,3 +720,27 @@ P(id="041", slug="green-kitchen-reel", pillar="Reel", kind="reel", renders=["g08
           "Would you choose green for your kitchen? Interior design & 3D visualization by KAÏRA Interior Design.",
   hashtags=" ".join(CORE + ["#kitchendesign", "#greenkitchen", "#luxurykitchen", "#kitchenisland", "#brasshardware",
                             "#customcabinetry", "#residentialdesign", "#3dvisualization", "#interiorrender", "#archviz"]))
+
+# ---- 22 Dec 2026: buffer refill (4 ready left after 037). ----
+
+# 042 — Children's Rooms — studio & process (Sun 27 Dec): what a children's room project includes (k01, k04, k05, k06
+# last used 20 Nov in reel 010, none as a cover; solid cover; OCR and eye check 22 Dec: no lettering on the four renders)
+P(id="042", slug="small-rooms-whole-projects", pillar="Process", kind="carousel", renders=["k04", "k06", "k05", "k01"],
+  build=lambda S: [
+      S.solid("burgundy", "Studio &amp; process", "Small rooms,<br>whole projects", "How we design a child's room.",
+              foot="Swipe"),
+      S.render_slide("k04", "white", "Nuages — two backlit clouds over a sage upholstered bed", "02 / 06"),
+      S.render_slide("k06", "white", "Jungle Douce — a canopy cot under painted leaves", "03 / 06"),
+      S.render_slide("k05", "white", "Ourson Caramel — a scalloped headboard under a lit arch", "04 / 06"),
+      S.render_slide("k01", "white", "Douceur Lapin — a canopy cot in a lit pink arch", "05 / 06"),
+      S.numbered("white", "Studio &amp; process", "What we deliver", [
+          ("One idea", "A theme, a palette and a moodboard for the room."),
+          ("A dimensioned layout", "Bed, storage and play space, placed to scale."),
+          ("3D views", "Every wall seen before anything is built."),
+          ("Workshop drawings", "Each bespoke piece drawn for the joiner.")], size_t=80, pg="06 / 06")],
+  caption="Small rooms, whole projects.\n\nA child's room gets the full studio process: one idea to build the room around, "
+          "a dimensioned layout, 3D views of every wall, and drawings for each bespoke piece, from the scalloped "
+          "headboards to the lit arched niches and the low open shelves.\n\nPlanning a nursery or a child's room? "
+          "Send us a message.",
+  hashtags=" ".join(CORE + ["#kidsroomdesign", "#childrensroom", "#nurserydesign", "#kidsbedroom", "#kidsinterior",
+                            "#bespokefurniture", "#joinerydesign", "#interiordesignservices", "#3dvisualization"]))
