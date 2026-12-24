@@ -19,5 +19,13 @@
  "permalink": null,
  "checks": [
   "038-1: n08 whole, 100 %, pixel-identical on the HD slide"
- ]
+ ],
+ "media_urls": {
+  "1.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/038_facing-the-skyline/1.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)",
+ "last_attempt": {
+  "at": "2026-12-23T17:38Z",
+  "result": "not published: the approval request for the Instagram publish call was still unanswered when the session restarted; the call did not run. Status kept \"ready\"."
+ }
 }
