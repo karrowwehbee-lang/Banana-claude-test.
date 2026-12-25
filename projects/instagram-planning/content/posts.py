@@ -744,3 +744,20 @@ P(id="042", slug="small-rooms-whole-projects", pillar="Process", kind="carousel"
           "Send us a message.",
   hashtags=" ".join(CORE + ["#kidsroomdesign", "#childrensroom", "#nurserydesign", "#kidsbedroom", "#kidsinterior",
                             "#bespokefurniture", "#joinerydesign", "#interiordesignservices", "#3dvisualization"]))
+
+# ---- 25 Dec 2026: buffer refill (4 ready left after 038). ----
+
+# 043 — Residential — Reel (Wed 30 Dec): three living rooms (n03, n02 last used 12 Nov in 001, n03 as its cover, so
+# not a cover here: the reel opens on its title card; n09 16 Nov; r19 19 Nov). Three different homes, never claimed as
+# one: n03 and n02 are the same home (001). OCR and eye check 25 Dec: no lettering; TV screens switched off.
+P(id="043", slug="three-living-rooms-reel", pillar="Reel", kind="reel", renders=["n03", "n02", "n09", "r19"],
+  reel=dict(kick="Residential Interiors", title="Three<br>living rooms", scenes=[
+      ("n03", "Bouclé curves and a portrait canvas"), ("n02", "The dining room beyond, a gallery of portraits"),
+      ("n09", "Walnut, a stone panel and a cove of light"), ("r19", "An open plan between light wood columns")]),
+  caption="Three living rooms.\n\nWhite bouclé curves and a portrait canvas, with a dining room of portraits beyond; a "
+          "walnut wall with lit black shelving beside a pale stone panel, under a cove of light; an open plan of "
+          "modular sofas between light wood columns, the dining table in the distance.\n\nWhich one would you live "
+          "in? Interior design & 3D visualization by KAÏRA Interior Design.",
+  hashtags=" ".join(CORE + ["#livingroomdesign", "#livingroom", "#residentialdesign", "#contemporaryinterior",
+                            "#boucle", "#walnut", "#indirectlighting", "#3dvisualization", "#interiorrender",
+                            "#archviz"]))
