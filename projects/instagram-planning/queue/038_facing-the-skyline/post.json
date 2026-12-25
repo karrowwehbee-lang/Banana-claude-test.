@@ -12,11 +12,11 @@
  "caption": "Facing the skyline.\n\nWoven armchairs with cream cushions, a bar clad in walnut battens and topped with green marble, a line of light under the counter and another around the ceiling. White marble underfoot, the city all around.\n\nRooftop bar & lounge. Interior design & 3D visualization by KAÏRA Interior Design.",
  "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #rooftopbar #rooftoplounge #hospitalitydesign #bardesign #loungedesign #walnut #greenmarble #indirectlighting #cityview #outdoorliving",
  "full_caption": "Facing the skyline.\n\nWoven armchairs with cream cushions, a bar clad in walnut battens and topped with green marble, a line of light under the counter and another around the ceiling. White marble underfoot, the city all around.\n\nRooftop bar & lounge. Interior design & 3D visualization by KAÏRA Interior Design.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #rooftopbar #rooftoplounge #hospitalitydesign #bardesign #loungedesign #walnut #greenmarble #indirectlighting #cityview #outdoorliving",
- "status": "ready",
+ "status": "published",
  "created": "2026-12-15",
- "published_at": null,
- "media_id": null,
- "permalink": null,
+ "published_at": "2026-12-25T15:08:00Z",
+ "media_id": "17919384174590278",
+ "permalink": "https://www.instagram.com/p/DhYEKZtDpUb/",
  "checks": [
   "038-1: n08 whole, 100 %, pixel-identical on the HD slide"
  ],
@@ -25,7 +25,7 @@
  },
  "hosting": "fallback: Banana-claude-test (public)",
  "last_attempt": {
-  "at": "2026-12-23T17:38Z",
-  "result": "not published: the approval request for the Instagram publish call was still unanswered when the session restarted; the call did not run. Status kept \"ready\"."
+  "at": "2026-12-24T17:38Z",
+  "result": "publish call sent on 24 Dec; it waited for approval and ran on 25 Dec ≈15:08 GMT, media id returned."
  }
 }
