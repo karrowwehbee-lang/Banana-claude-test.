@@ -25,5 +25,14 @@
  "permalink": null,
  "checks": [
   "reel 21.1 s — renders shown whole: etage1-sejour-09, etage1-sejour-04, etage1-sejour-06, etage1-sejour-08, rdc-salon-01, rdc-salon-09"
- ]
+ ],
+ "media_urls": {
+  "reel.mp4": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/039_villa-in-light-reel/reel.mp4",
+  "cover.jpg": "https://raw.githubusercontent.com/karrowwehbee-lang/Banana-claude-test./refs/heads/claude/kaira-interior-design-skill-1isxi1/projects/instagram-planning/queue/039_villa-in-light-reel/cover.jpg"
+ },
+ "hosting": "fallback: Banana-claude-test (public)",
+ "last_attempt": {
+  "at": "2026-12-26T17:38Z",
+  "result": "not published: the approval request for the Instagram publish call was still unanswered when the session restarted; the call did not run. Status kept \"ready\"."
+ }
 }

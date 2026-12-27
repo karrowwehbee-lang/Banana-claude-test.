@@ -1,0 +1,33 @@
+{
+ "id": "044",
+ "slug": "the-ground-floor",
+ "pillar": "Project",
+ "kind": "carousel",
+ "renders": [
+  "rdc-salon-02",
+  "rdc-salon-05",
+  "rdc-salon-06",
+  "rdc-salon-10"
+ ],
+ "files": [
+  "1.jpg",
+  "2.jpg",
+  "3.jpg",
+  "4.jpg",
+  "5.jpg"
+ ],
+ "caption": "The ground floor.\n\nGrey and cream modular sofas under a line-drawing canvas; a long dining table on a fluted dark base under a ribbon of light; a large portrait in a wide-brimmed hat by the passage; dark wood double doors set between cream panels. Light oak columns on fluted, backlit bases tie the rooms together.\n\nSwipe through the ground floor and save it for your own home project.",
+ "hashtags": "#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #villadesign #livingroomdesign #diningroom #oakwood #woodpanelling #indirectlighting #artininteriors #contemporaryinterior #luxuryhomes #residentialdesign",
+ "full_caption": "The ground floor.\n\nGrey and cream modular sofas under a line-drawing canvas; a long dining table on a fluted dark base under a ribbon of light; a large portrait in a wide-brimmed hat by the passage; dark wood double doors set between cream panels. Light oak columns on fluted, backlit bases tie the rooms together.\n\nSwipe through the ground floor and save it for your own home project.\n\n#kairainteriordesign #interiorarchitecture #interiordesign #luxuryinteriors #interiordesigner #villadesign #livingroomdesign #diningroom #oakwood #woodpanelling #indirectlighting #artininteriors #contemporaryinterior #luxuryhomes #residentialdesign",
+ "status": "ready",
+ "created": "2026-12-27",
+ "published_at": null,
+ "media_id": null,
+ "permalink": null,
+ "checks": [
+  "044-1: rdc-salon-02 whole, 100 %, pixel-identical on the HD slide",
+  "044-2: rdc-salon-05 whole, 100 %, pixel-identical on the HD slide",
+  "044-3: rdc-salon-06 whole, 100 %, pixel-identical on the HD slide",
+  "044-4: rdc-salon-10 whole, 100 %, pixel-identical on the HD slide"
+ ]
+}

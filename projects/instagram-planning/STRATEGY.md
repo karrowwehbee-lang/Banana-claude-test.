@@ -138,3 +138,15 @@ vs ≈ 25): keep two Reels a week; the week of 20–26 Dec carries two (039 Thu 
 because of the missed post), in the order Karen previewed. Lesson: one Reel lifts the whole account for a day, one missed
 day drops it to almost nothing. No hashtag change (no per-hashtag data). Next 7 days (035–041, 20–26 Dec) rendered and
 previewed; queue holds 7 ready items.
+
+**27 Dec 2026 (weekly review — posts 035–038, 20–26 Dec; no post on 23, 24 and 26 Dec: the publishing call waited for an
+approval that was not answered in time, so 038 went out on 25 Dec at 15:08 and 039 is still waiting).** Single image 038
+*Facing the skyline* best, 41 accounts and 70 views after two days; carousels 035 *Stone, walnut & light* 26, 037 *Soft
+grey, bold art* 26 and 036 *Designing for rest* 25 (weakest, no like). 0–1 like per post, no saves, shares, comments,
+follows or profile visits. No Reel went out this week (039 and 041 were planned). +20 new followers over the week, but the
+profile shows 1,930 followers today (2,013 on 20 Dec). Daily account reach: 16–23 on 20–22 Dec, 7 and 3 on the two days
+without a post, 39 on 25 Dec, 10 on 26 Dec. **Decision:** no format change — Reels remain the lever (029: 130 accounts
+vs ≈ 26 for a carousel); the week of 27 Dec–2 Jan carries three Reels (039, 041, 043, in the order Karen previewed), so
+Fri 1 Jan is a project carousel (044) instead of a fourth Reel. Lesson: the lowest weekly reach since the launch comes
+from three missed days and no Reel, not from the content — the publishing approval must be answered at 17:37 GMT. No
+hashtag change (no per-hashtag data). Next 7 days (039–045, 27 Dec–2 Jan) rendered and previewed; queue holds 7 ready items.

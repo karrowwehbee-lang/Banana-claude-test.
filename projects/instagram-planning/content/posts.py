@@ -761,3 +761,48 @@ P(id="043", slug="three-living-rooms-reel", pillar="Reel", kind="reel", renders=
   hashtags=" ".join(CORE + ["#livingroomdesign", "#livingroom", "#residentialdesign", "#contemporaryinterior",
                             "#boucle", "#walnut", "#indirectlighting", "#3dvisualization", "#interiorrender",
                             "#archviz"]))
+
+# ---- 27 Dec 2026 (weekly review): next 7 days = 039–045, two new items. The week already carries three Reels (039, 041,
+# 043), so Fri 1 Jan is a project carousel rather than a fourth Reel. ----
+
+# 044 — Villa — project (Fri 1 Jan): the ground floor (rdc-salon-02 used 21 Nov, never a cover; rdc-salon-05 launch feed
+# of 11 Nov, inner slide only; rdc-salon-06 23 Nov, inner; rdc-salon-10 14 Nov). OCR and eye check 27 Dec: no lettering.
+P(id="044", slug="the-ground-floor", pillar="Project", kind="carousel",
+  renders=["rdc-salon-02", "rdc-salon-05", "rdc-salon-06", "rdc-salon-10"],
+  build=lambda S: [
+      S.cover("rdc-salon-02", "white", "Villa", "The ground<br>floor", "Living room"),
+      S.render_slide("rdc-salon-05", "white", "Dining — a ribbon of light over the table", "02 / 05"),
+      S.render_slide("rdc-salon-06", "white", "A portrait in a wide-brimmed hat, painted large, by the passage", "03 / 05"),
+      S.render_slide("rdc-salon-10", "white", "Dark wood double doors between cream panels", "04 / 05"),
+      S.numbered("olive", "Design notes", "The ground floor", [
+          ("Oak and cream", "Light oak columns between cream panels, wall after wall."),
+          ("Light from below", "Each oak column rises from a fluted, backlit base."),
+          ("A cove", "A line of warm light traces the edge of each ceiling."),
+          ("Art at scale", "One large canvas per wall: a line drawing, a red abstract, a portrait.")],
+          size_t=80, pg="05 / 05")],
+  caption="The ground floor.\n\nGrey and cream modular sofas under a line-drawing canvas; a long dining table on a fluted "
+          "dark base under a ribbon of light; a large portrait in a wide-brimmed hat by the passage; dark wood double "
+          "doors set between cream panels. Light oak columns on fluted, backlit bases tie the rooms together.\n\n"
+          "Swipe through the ground floor and save it for your own home project.",
+  hashtags=" ".join(CORE + ["#villadesign", "#livingroomdesign", "#diningroom", "#oakwood", "#woodpanelling",
+                            "#indirectlighting", "#artininteriors", "#contemporaryinterior", "#luxuryhomes",
+                            "#residentialdesign"]))
+
+# 045 — Beauty Salon — materials (Sat 2 Jan): s13, s09, s12 last used 12 Dec in 028 (s12 as its cover, so inner slide
+# here; 21 days on 2 Jan). Palette slide first; none of the three shows the salon's name (masks.json covers s10, s11,
+# s14, not used here). OCR and eye check 27 Dec: no lettering beyond tiny product labels.
+P(id="045", slug="taupe-white-and-walnut", pillar="Materials", kind="carousel", renders=["s13", "s09", "s12"],
+  build=lambda S: [
+      S.palette_slide("white", "Material study", "Taupe, white<br>&amp; walnut", [
+          ("Taupe", S.sample("s13", (20, 380, 200, 560))), ("Warm white", S.sample("s13", (1250, 700, 1400, 1000))),
+          ("Walnut", S.sample("s12", (1160, 1040, 1320, 1200))), ("Grey", S.sample("s09", (335, 1260, 405, 1450)))],
+          "Tints sampled from our renders."),
+      S.render_slide("s13", "white", "Pedicure and shampoo under a lit wave", "02 / 04"),
+      S.render_slide("s09", "white", "Walnut shelves for the wigs, grey stools in front", "03 / 04"),
+      S.render_slide("s12", "white", "Arched mirrors, walnut units and chocolate leather chairs", "04 / 04")],
+  caption="Taupe, white & walnut.\n\nThe palette of our beauty salon: a taupe wall behind a wave of white, lit along its "
+          "edge; warm white walls and arched mirrors; walnut shelves and units; grey upholstery and chocolate "
+          "leather chairs. The light follows the curves.\n\nWhich tone would you start from? Beauty salon. Interior "
+          "design & 3D visualization by KAÏRA Interior Design.",
+  hashtags=" ".join(CORE + ["#beautysalon", "#salondesign", "#saloninterior", "#commercialdesign", "#materialpalette",
+                            "#walnut", "#neutraltones", "#indirectlighting", "#interiordetails"]))
