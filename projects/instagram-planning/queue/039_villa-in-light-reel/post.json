@@ -32,7 +32,17 @@
  },
  "hosting": "fallback: Banana-claude-test (public)",
  "last_attempt": {
-  "at": "2026-12-26T17:38Z",
-  "result": "not published: the approval request for the Instagram publish call was still unanswered when the session restarted; the call did not run. Status kept \"ready\"."
- }
+  "at": "2026-12-28T17:38Z",
+  "result": "publish call sent; waiting for approval"
+ },
+ "attempts": [
+  {
+   "at": "2026-12-26T17:38Z",
+   "result": "not run: publish approval request unanswered before the session restarted"
+  },
+  {
+   "at": "2026-12-27T17:38Z",
+   "result": "not run: publish approval request unanswered before the session restarted"
+  }
+ ]
 }
